@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="">
+  <meta name="author" content="">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link rel="icon" type="image/png" sizes="32x32" href="blazemeter-favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="blazemeter-favicon-512x512.png">
+  <link rel="apple-touch-icon" href="blazemeter-favicon-512x512.png">
+
+  <title>Product Details - STORE</title>
+  <link href="node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/latofonts.css" rel="stylesheet" type="text/css">
+  <link href="css/latostyle.css" rel="stylesheet" type="text/css">
+  <link href="style.css" rel="stylesheet" type="text/css">
+  <link href="animations.css" rel="stylesheet" type="text/css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <style>
+    .navbar-toggler {
+      z-index: 1;
+    }
+
+    body {
+      font-size: 11pt;
+      color: #868688;
+      background-color: #FAFCFF;
+    }
+
+    nav {
+      background: linear-gradient(135deg, #4c00ff, #00cfff);
+      box-shadow: 0 2px 10px rgba(0, 102, 204, 0.3);
+    }
+
+    #footc {
+      padding-bottom: 3rem;
+      padding-top: 3rem;
+      background: linear-gradient(135deg, #4c00ff, #00cfff);
+      box-shadow: 0 2px 10px rgba(0, 102, 204, 0.3);
+      color: white;
+    }
+
+    nav a {
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #00aaff;
+      text-decoration: none;
+      text-shadow: 0 0 8px rgba(0, 170, 255, 0.5);
+    }
+
+    #nava {
+      color: white;
+      text-decoration: none;
+    }
+
+    .product-container {
+      background: white;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      margin-top: 30px;
+      animation: fadeInUp 0.8s ease;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .product-image-container {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .product-image {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .product-image:hover {
+      transform: scale(1.05);
+    }
+
+    .product-title {
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 20px;
+      animation: slideInLeft 0.8s ease;
+    }
+
+    @keyframes slideInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .product-price {
+      font-size: 2rem;
+      color: #4c00ff;
+      font-weight: bold;
+      margin-bottom: 20px;
+      animation: slideInRight 0.8s ease;
+    }
+
+    @keyframes slideInRight {
+      from {
+        opacity: 0;
+        transform: translateX(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .product-description {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #666;
+      margin-bottom: 30px;
+      animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+
+    .btn-add-to-cart {
+      background: linear-gradient(45deg, #34a853, #0f9d58);
+      border: none;
+      padding: 15px 40px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      border-radius: 30px;
+      color: white;
+      transition: all 0.3s ease;
+      box-shadow: 0 5px 15px rgba(52, 168, 83, 0.3);
+      animation: bounceIn 1s ease;
+    }
+
+    @keyframes bounceIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.3);
+      }
+      50% {
+        transform: scale(1.05);
+      }
+      70% {
+        transform: scale(0.9);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    .btn-add-to-cart:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(52, 168, 83, 0.4);
+      background: linear-gradient(45deg, #2d8f47, #0d8a4f);
+    }
+
+    .quantity-selector {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .quantity-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 2px solid #4c00ff;
+      background: white;
+      color: #4c00ff;
+      font-weight: bold;
+      font-size: 1.2rem;
+      transition: all 0.3s ease;
+    }
+
+    .quantity-btn:hover {
+      background: #4c00ff;
+      color: white;
+      transform: scale(1.1);
+    }
+
+    .quantity-input {
+      width: 60px;
+      text-align: center;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      padding: 8px;
+      font-size: 1.1rem;
+    }
+
+    .product-specs {
+      background: #f8f9fa;
+      border-radius: 10px;
+      padding: 20px;
+      margin-top: 30px;
+    }
+
+    .spec-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid #e9ecef;
+    }
+
+    .spec-item:last-child {
+      border-bottom: none;
+    }
+
+    .spec-label {
+      font-weight: bold;
+      color: #333;
+    }
+
+    .spec-value {
+      color: #666;
+    }
+
+    .related-products {
+      margin-top: 50px;
+    }
+
+    .related-product-card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+      margin-bottom: 20px;
+    }
+
+    .related-product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .related-product-image {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .related-product-info {
+      padding: 15px;
+    }
+
+    .related-product-title {
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .related-product-price {
+      font-size: 1.2rem;
+      color: #4c00ff;
+      font-weight: bold;
+    }
+
+    .loading-spinner {
+      display: none;
+      text-align: center;
+      padding: 50px;
+    }
+
+    .spinner {
+      border: 4px solid #f3f3f3;
+      border-top: 4px solid #4c00ff;
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      animation: spin 1s linear infinite;
+      margin: 0 auto;
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .success-message {
+      display: none;
+      background: #d4edda;
+      color: #155724;
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 20px;
+      border: 1px solid #c3e6cb;
+      animation: slideDown 0.5s ease;
+    }
+
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav style="height:80px" class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" id="nava" href="index.html">
+        <img width=50 height=50 style="margin-right:10px" src="blazemeter-favicon-512x512.png">
+        PRODUCT STORE
+      </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="cart.html">Cart</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" id="login2" data-toggle="modal" data-target="#logInModal">Log in</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" style="display:none" id="logout2" onClick="logOut()">Log out</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" style="display:none" id="nameofuser"></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" id="signin2" data-toggle="modal" data-target="#signInModal">Sign up</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Loading Spinner -->
+  <div class="loading-spinner" id="loadingSpinner">
+    <div class="spinner"></div>
+    <p class="mt-3">Loading product details...</p>
+  </div>
+
+  <!-- Product Content -->
+  <div class="container">
+    <div class="product-container" id="productContainer" style="display: none;">
+      <div class="row">
+        <div class="col-md-6">
+          <div class="product-image-container">
+            <img id="productImage" src="" alt="Product Image" class="product-image">
+          </div>
+        </div>
+        <div class="col-md-6">
+          <h1 class="product-title" id="productTitle">Product Title</h1>
+          <div class="product-price" id="productPrice">$0.00</div>
+          <div class="product-description" id="productDescription">
+            Product description will appear here...
+          </div>
+          
+          <div class="quantity-selector">
+            <label>Quantity:</label>
+            <button class="quantity-btn" onclick="decreaseQuantity()">-</button>
+            <input type="number" id="quantity" class="quantity-input" value="1" min="1" max="10">
+            <button class="quantity-btn" onclick="increaseQuantity()">+</button>
+          </div>
+          
+          <button class="btn btn-add-to-cart btn-lg" onclick="addToCart()">
+            <i class="fas fa-shopping-cart"></i> Add to Cart
+          </button>
+          
+          <div class="success-message" id="successMessage">
+            <i class="fas fa-check-circle"></i> Product added to cart successfully!
+          </div>
+          
+          <div class="product-specs">
+            <h5>Product Specifications</h5>
+            <div class="spec-item">
+              <span class="spec-label">Category:</span>
+              <span class="spec-value" id="productCategory">Electronics</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Brand:</span>
+              <span class="spec-value" id="productBrand">Premium Brand</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Availability:</span>
+              <span class="spec-value" id="productAvailability">In Stock</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">SKU:</span>
+              <span class="spec-value" id="productSKU">N/A</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Related Products -->
+    <div class="related-products" id="relatedProducts" style="display: none;">
+      <h3 class="mb-4">Related Products</h3>
+      <div class="row" id="relatedProductsContainer">
+        <!-- Related products will be loaded here -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div id="footc">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-4 col-lg-4 col-md-4">
+          <div class="thumbnail">
+            <div class="caption">
+              <h4><b>About Us</b></h4>
+              <p>We believe performance needs to be validated at every stage of the software development cycle and our
+                open source compatible, massively scalable platform makes that a reality.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-3 col-lg-3 col-md-3">
+          <div class="thumbnail">
+            <div class="caption">
+              <h4><b>Get in Touch</b></h4>
+              <p>Address: 2390 El Camino Real</p>
+              <p>Phone: +440 123456</p>
+              <p>Email: demo@blazemeter.com</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-4 col-lg-4 col-md-4">
+          <div class="thumbnail">
+            <div class="caption">
+              <h4><img width=50 height=50 style="margin-right:10px" src="blazemeter-favicon-512x512.png"> PRODUCT STORE</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="py-5 bg-inverse">
+    <p class="m-0 text-center text-white">Copyright © Product Store</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="node_modules/jquery/dist/jquery.min.js"></script>
+  <script src="node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <script>
+    var API_URL = 'https://api.demoblaze.com';
+    let currentProduct = null;
+    let cart = [];
+
+    $(document).ready(function() {
+      loadProductFromURL();
+      loadCart();
+      checkUserSession();
+    });
+
+    function loadProductFromURL() {
+      const urlParams = new URLSearchParams(window.location.search);
+      const productId = urlParams.get('idp_');
+      
+      if (productId) {
+        loadProductDetails(productId);
+      } else {
+        showError('Product ID not found');
+      }
+    }
+
+    function loadProductDetails(productId) {
+      $('#loadingSpinner').show();
+      
+      // Simulate loading product details from API
+      setTimeout(() => {
+        // Mock product data - in real app, this would come from API
+        const mockProducts = {
+          '1': {
+            id: '1',
+            title: 'Samsung Galaxy S21',
+            price: 799.99,
+            description: 'The Samsung Galaxy S21 features a stunning 6.2-inch Dynamic AMOLED display, powerful Exynos 2100 processor, and impressive camera system with 64MP main sensor. Experience flagship performance with 5G connectivity and all-day battery life.',
+            image: 'Samsung1.jpg',
+            category: 'Phones',
+            brand: 'Samsung',
+            availability: 'In Stock',
+            sku: 'SGS21-001'
+          },
+          '2': {
+            id: '2',
+            title: 'Nexus 6P',
+            price: 499.99,
+            description: 'The Nexus 6P offers a premium aluminum build, 5.7-inch AMOLED display, and excellent camera performance. Running pure Android experience with timely updates and powerful Snapdragon 810 processor.',
+            image: 'nexus1.jpg',
+            category: 'Phones',
+            brand: 'Google',
+            availability: 'Limited Stock',
+            sku: 'NEX6P-002'
+          },
+          '3': {
+            id: '3',
+            title: 'iPhone 12 Pro',
+            price: 999.99,
+            description: 'iPhone 12 Pro features A14 Bionic chip, Pro camera system with LiDAR scanner, and Super Retina XDR display. Made with surgical-grade stainless steel and ceramic shield for enhanced durability.',
+            image: 'iphone1.jpg',
+            category: 'Phones',
+            brand: 'Apple',
+            availability: 'In Stock',
+            sku: 'IP12P-003'
+          }
+        };
+
+        currentProduct = mockProducts[productId] || mockProducts['1'];
+        
+        if (currentProduct) {
+          displayProduct(currentProduct);
+          loadRelatedProducts(currentProduct.category);
+        } else {
+          showError('Product not found');
+        }
+        
+        $('#loadingSpinner').hide();
+      }, 1000);
+    }
+
+    function displayProduct(product) {
+      $('#productTitle').text(product.title);
+      $('#productPrice').text(`$${product.price}`);
+      $('#productDescription').text(product.description);
+      $('#productImage').attr('src', product.image);
+      $('#productCategory').text(product.category);
+      $('#productBrand').text(product.brand);
+      $('#productAvailability').text(product.availability);
+      $('#productSKU').text(product.sku);
+      
+      $('#productContainer').show();
+    }
+
+    function loadRelatedProducts(category) {
+      // Mock related products
+      const relatedProducts = [
+        {
+          id: '4',
+          title: 'OnePlus 9 Pro',
+          price: 729.99,
+          image: 'https://via.placeholder.com/300x200/4c00ff/ffffff?text=OnePlus+9+Pro'
+        },
+        {
+          id: '5',
+          title: 'Google Pixel 6',
+          price: 599.99,
+          image: 'https://via.placeholder.com/300x200/00cfff/ffffff?text=Pixel+6'
+        },
+        {
+          id: '6',
+          title: 'Xiaomi Mi 11',
+          price: 449.99,
+          image: 'https://via.placeholder.com/300x200/34a853/ffffff?text=Mi+11'
+        }
+      ];
+
+      const container = $('#relatedProductsContainer');
+      container.empty();
+
+      relatedProducts.forEach(product => {
+        const productHTML = `
+          <div class="col-md-4">
+            <div class="related-product-card">
+              <img src="${product.image}" alt="${product.title}" class="related-product-image">
+              <div class="related-product-info">
+                <div class="related-product-title">${product.title}</div>
+                <div class="related-product-price">$${product.price}</div>
+                <a href="prod.html?idp_=${product.id}" class="btn btn-sm btn-primary mt-2">View Details</a>
+              </div>
+            </div>
+          </div>
+        `;
+        container.append(productHTML);
+      });
+
+      $('#relatedProducts').show();
+    }
+
+    function increaseQuantity() {
+      const quantityInput = document.getElementById('quantity');
+      const currentValue = parseInt(quantityInput.value);
+      if (currentValue < 10) {
+        quantityInput.value = currentValue + 1;
+      }
+    }
+
+    function decreaseQuantity() {
+      const quantityInput = document.getElementById('quantity');
+      const currentValue = parseInt(quantityInput.value);
+      if (currentValue > 1) {
+        quantityInput.value = currentValue - 1;
+      }
+    }
+
+    function addToCart() {
+      if (!currentProduct) return;
+
+      const quantity = parseInt(document.getElementById('quantity').value);
+      
+      const cartItem = {
+        id: currentProduct.id,
+        name: currentProduct.title,
+        price: currentProduct.price,
+        image: currentProduct.image,
+        quantity: quantity,
+        description: currentProduct.description
+      };
+
+      // Check if item already exists in cart
+      const existingItemIndex = cart.findIndex(item => item.id === cartItem.id);
+      
+      if (existingItemIndex !== -1) {
+        cart[existingItemIndex].quantity += quantity;
+      } else {
+        cart.push(cartItem);
+      }
+
+      saveCart();
+      showSuccessMessage();
+      
+      // Reset quantity
+      document.getElementById('quantity').value = 1;
+    }
+
+    function saveCart() {
+      localStorage.setItem('cart', JSON.stringify(cart));
+    }
+
+    function loadCart() {
+      const savedCart = localStorage.getItem('cart');
+      if (savedCart) {
+        cart = JSON.parse(savedCart);
+      }
+    }
+
+    function showSuccessMessage() {
+      const successMessage = document.getElementById('successMessage');
+      successMessage.style.display = 'block';
+      
+      setTimeout(() => {
+        successMessage.style.display = 'none';
+      }, 3000);
+    }
+
+    function showError(message) {
+      $('#loadingSpinner').hide();
+      $('#productContainer').html(`
+        <div class="alert alert-danger">
+          <h4>Error</h4>
+          <p>${message}</p>
+          <a href="index.html" class="btn btn-primary">Back to Products</a>
+        </div>
+      `).show();
+    }
+
+    function getCookie(cname) {
+      const name = cname + "=";
+      const ca = document.cookie.split(';');
+      for (let i = 0; i < ca.length; i++) {
+        let c = ca[i];
+        while (c.charAt(0) === ' ') c = c.substring(1);
+        if (c.indexOf(name) === 0) return c.substring(name.length, c.length);
+      }
+      return "";
+    }
+
+    function checkUserSession() {
+      const userToken = getCookie("tokenp_");
+      if (userToken) {
+        document.getElementById("signin2").style.display = 'none';
+        document.getElementById("login2").style.display = 'none';
+        document.getElementById('nameofuser').textContent = "Welcome User";
+        document.getElementById('nameofuser').style.display = 'block';
+        document.getElementById('logout2').style.display = 'block';
+      }
+    }
+
+    function logOut() {
+      document.cookie = 'tokenp_' + "=;expires=Thu, 01 Jan 1970 00:00:00 GMT";
+      location.href = 'index.html';
+    }
+  </script>
+</body>
+
+</html>

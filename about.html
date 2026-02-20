@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="">
+  <meta name="author" content="">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link rel="icon" type="image/png" sizes="32x32" href="blazemeter-favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="blazemeter-favicon-512x512.png">
+  <link rel="apple-touch-icon" href="blazemeter-favicon-512x512.png">
+
+  <title>About Us - STORE</title>
+  <link href="node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/latofonts.css" rel="stylesheet" type="text/css">
+  <link href="css/latostyle.css" rel="stylesheet" type="text/css">
+  <link href="style.css" rel="stylesheet" type="text/css">
+  <link href="animations.css" rel="stylesheet" type="text/css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <style>
+    .navbar-toggler {
+      z-index: 1;
+    }
+
+    body {
+      font-size: 11pt;
+      color: #868688;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+    }
+
+    nav {
+      background: linear-gradient(135deg, #4c00ff, #00cfff);
+      box-shadow: 0 2px 10px rgba(0, 102, 204, 0.3);
+    }
+
+    #footc {
+      padding-bottom: 3rem;
+      padding-top: 3rem;
+      background: linear-gradient(135deg, #4c00ff, #00cfff);
+      box-shadow: 0 2px 10px rgba(0, 102, 204, 0.3);
+      color: white;
+    }
+
+    nav a {
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #00aaff;
+      text-decoration: none;
+      text-shadow: 0 0 8px rgba(0, 170, 255, 0.5);
+    }
+
+    #nava {
+      color: white;
+      text-decoration: none;
+    }
+
+    .about-hero {
+      padding: 80px 0;
+      text-align: center;
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about-hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23ffffff" fill-opacity="0.1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,138.7C960,139,1056,117,1152,112C1248,107,1344,117,1392,122.7L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>') no-repeat bottom;
+      background-size: cover;
+    }
+
+    .about-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .about-title {
+      font-size: 3.5rem;
+      font-weight: bold;
+      margin-bottom: 20px;
+      animation: fadeInDown 1s ease;
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .about-subtitle {
+      font-size: 1.5rem;
+      margin-bottom: 40px;
+      animation: fadeInUp 1s ease 0.3s both;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .story-section {
+      background: white;
+      padding: 80px 0;
+      margin: 50px 0;
+      border-radius: 20px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    }
+
+    .story-content {
+      animation: slideInLeft 0.8s ease;
+    }
+
+    @keyframes slideInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .story-image {
+      animation: slideInRight 0.8s ease;
+    }
+
+    @keyframes slideInRight {
+      from {
+        opacity: 0;
+        transform: translateX(50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .feature-box {
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      text-align: center;
+      margin-bottom: 30px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+      animation: fadeInUp 0.8s ease;
+    }
+
+    .feature-box:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    }
+
+    .feature-icon {
+      font-size: 3rem;
+      color: #4c00ff;
+      margin-bottom: 20px;
+      animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+      }
+      40% {
+        transform: translateY(-10px);
+      }
+      60% {
+        transform: translateY(-5px);
+      }
+    }
+
+    .team-section {
+      background: white;
+      padding: 80px 0;
+      margin: 50px 0;
+      border-radius: 20px;
+    }
+
+    .team-member {
+      text-align: center;
+      margin-bottom: 40px;
+      animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.9);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    .team-avatar {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      margin: 0 auto 20px;
+      background: linear-gradient(135deg, #4c00ff, #00cfff);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 3rem;
+      font-weight: bold;
+      transition: transform 0.3s ease;
+    }
+
+    .team-avatar:hover {
+      transform: scale(1.1);
+    }
+
+    .team-name {
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 5px;
+    }
+
+    .team-role {
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .stats-section {
+      background: linear-gradient(135deg, #4c00ff, #00cfff);
+      color: white;
+      padding: 60px 0;
+      margin: 50px 0;
+      border-radius: 20px;
+    }
+
+    .stat-item {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .stat-number {
+      font-size: 3rem;
+      font-weight: bold;
+      margin-bottom: 10px;
+      animation: countUp 2s ease;
+    }
+
+    @keyframes countUp {
+      from {
+        opacity: 0;
+        transform: scale(0.5);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    .stat-label {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    .timeline {
+      position: relative;
+      padding: 20px 0;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(135deg, #4c00ff, #00cfff);
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 50px;
+      animation: slideIn 0.8s ease;
+    }
+
+    @keyframes slideIn {
+      from {
+        opacity: 0;
+        transform: translateX(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .timeline-content {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      width: 45%;
+      transition: transform 0.3s ease;
+    }
+
+    .timeline-content:hover {
+      transform: scale(1.05);
+    }
+
+    .timeline-item:nth-child(odd) .timeline-content {
+      margin-left: auto;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: 50%;
+      top: 30px;
+      width: 20px;
+      height: 20px;
+      background: #4c00ff;
+      border-radius: 50%;
+      transform: translateX(-50%);
+      border: 4px solid white;
+      box-shadow: 0 0 0 4px rgba(76, 0, 255, 0.2);
+    }
+
+    .cta-section {
+      background: white;
+      padding: 60px 0;
+      text-align: center;
+      border-radius: 20px;
+      margin: 50px 0;
+    }
+
+    .cta-title {
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .btn-cta {
+      background: linear-gradient(45deg, #4c00ff, #00cfff);
+      color: white;
+      padding: 15px 40px;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 30px;
+      transition: all 0.3s ease;
+      box-shadow: 0 5px 15px rgba(76, 0, 255, 0.3);
+    }
+
+    .btn-cta:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(76, 0, 255, 0.4);
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav style="height:80px" class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" id="nava" href="index.html">
+        <img width=50 height=50 style="margin-right:10px" src="blazemeter-favicon-512x512.png">
+        PRODUCT STORE
+      </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item active">
+            <a class="nav-link" href="about.html">About us <span class="sr-only">(current)</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="cart.html">Cart</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" id="login2" data-toggle="modal" data-target="#logInModal">Log in</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" style="display:none" id="logout2" onClick="logOut()">Log out</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" style="display:none" id="nameofuser"></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" id="signin2" data-toggle="modal" data-target="#signInModal">Sign up</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <div class="about-hero">
+    <div class="container about-content">
+      <h1 class="about-title">About PRODUCT STORE</h1>
+      <p class="about-subtitle">Your trusted partner for quality electronics and technology</p>
+    </div>
+  </div>
+
+  <!-- Story Section -->
+  <div class="container">
+    <div class="story-section">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <div class="story-content">
+            <h2 class="mb-4">Our Story</h2>
+            <p class="lead">Founded in 2020, PRODUCT STORE has been at the forefront of bringing cutting-edge technology to consumers worldwide.</p>
+            <p>We started with a simple mission: to make high-quality electronics accessible to everyone. Our journey began in a small garage with just three employees and a big dream.</p>
+            <p>Today, we're proud to serve millions of customers across the globe, offering the latest smartphones, laptops, and electronic devices from the world's most trusted brands.</p>
+            <p>Our commitment to quality, customer service, and innovation remains unwavering as we continue to grow and evolve in the ever-changing tech landscape.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="story-image">
+            <img src="https://via.placeholder.com/500x400/4c00ff/ffffff?text=Our+Story" alt="Our Story" class="img-fluid rounded">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Features Section -->
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4">
+        <div class="feature-box">
+          <div class="feature-icon">🚀</div>
+          <h3>Fast Delivery</h3>
+          <p>Get your orders delivered within 24-48 hours with our express shipping options available worldwide.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="feature-box">
+          <div class="feature-icon">🛡️</div>
+          <h3>Secure Shopping</h3>
+          <p>Shop with confidence knowing your transactions are protected by industry-leading security measures.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="feature-box">
+          <div class="feature-icon">💬</div>
+          <h3>24/7 Support</h3>
+          <p>Our dedicated customer support team is always here to help you with any questions or concerns.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats Section -->
+  <div class="container">
+    <div class="stats-section">
+      <div class="row">
+        <div class="col-md-3">
+          <div class="stat-item">
+            <div class="stat-number">1M+</div>
+            <div class="stat-label">Happy Customers</div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="stat-item">
+            <div class="stat-number">500+</div>
+            <div class="stat-label">Products</div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="stat-item">
+            <div class="stat-number">50+</div>
+            <div class="stat-label">Countries</div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="stat-item">
+            <div class="stat-number">99%</div>
+            <div class="stat-label">Satisfaction Rate</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Team Section -->
+  <div class="container">
+    <div class="team-section">
+      <h2 class="text-center mb-5">Meet Our Team</h2>
+      <div class="row">
+        <div class="col-md-3">
+          <div class="team-member">
+            <div class="team-avatar">JD</div>
+            <div class="team-name">John Doe</div>
+            <div class="team-role">CEO & Founder</div>
+            <p>Visionary leader with 15+ years in tech industry</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="team-member">
+            <div class="team-avatar">JS</div>
+            <div class="team-name">Jane Smith</div>
+            <div class="team-role">CTO</div>
+            <p>Tech expert driving innovation and development</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="team-member">
+            <div class="team-avatar">MJ</div>
+            <div class="team-name">Mike Johnson</div>
+            <div class="team-role">Head of Sales</div>
+            <p>Building relationships and growing our customer base</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="team-member">
+            <div class="team-avatar">EB</div>
+            <div class="team-name">Emily Brown</div>
+            <div class="team-role">Customer Success</div>
+            <p>Ensuring every customer has the best experience</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Timeline Section -->
+  <div class="container">
+    <div class="story-section">
+      <h2 class="text-center mb-5">Our Journey</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h4>2020 - The Beginning</h4>
+            <p>Started with just 3 employees and a vision to make technology accessible to everyone.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h4>2021 - First Milestone</h4>
+            <p>Reached 10,000 customers and expanded our product catalog to 100+ items.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h4>2022 - Global Expansion</h4>
+            <p>Expanded operations to 20 countries and launched our mobile app.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h4>2023 - Innovation Award</h4>
+            <p>Received the "Best E-commerce Platform" award for our customer-centric approach.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA Section -->
+  <div class="container">
+    <div class="cta-section">
+      <h2 class="cta-title">Ready to Join Our Community?</h2>
+      <p class="lead mb-4">Discover amazing products and experience exceptional service</p>
+      <a href="index.html" class="btn btn-cta btn-lg">Start Shopping</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div id="footc">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-4 col-lg-4 col-md-4">
+          <div class="thumbnail">
+            <div class="caption">
+              <h4><b>About Us</b></h4>
+              <p>We believe performance needs to be validated at every stage of the software development cycle and our
+                open source compatible, massively scalable platform makes that a reality.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-3 col-lg-3 col-md-3">
+          <div class="thumbnail">
+            <div class="caption">
+              <h4><b>Get in Touch</b></h4>
+              <p>Address: 2390 El Camino Real</p>
+              <p>Phone: +440 123456</p>
+              <p>Email: demo@blazemeter.com</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-4 col-lg-4 col-md-4">
+          <div class="thumbnail">
+            <div class="caption">
+              <h4><img width=50 height=50 style="margin-right:10px" src="blazemeter-favicon-512x512.png"> PRODUCT STORE</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="py-5 bg-inverse">
+    <p class="m-0 text-center text-white">Copyright © Product Store</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="node_modules/jquery/dist/jquery.min.js"></script>
+  <script src="node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+  <script>
+    function getCookie(cname) {
+      const name = cname + "=";
+      const ca = document.cookie.split(';');
+      for (let i = 0; i < ca.length; i++) {
+        let c = ca[i];
+        while (c.charAt(0) === ' ') c = c.substring(1);
+        if (c.indexOf(name) === 0) return c.substring(name.length, c.length);
+      }
+      return "";
+    }
+
+    function checkUserSession() {
+      const userToken = getCookie("tokenp_");
+      if (userToken) {
+        document.getElementById("signin2").style.display = 'none';
+        document.getElementById("login2").style.display = 'none';
+        document.getElementById('nameofuser').textContent = "Welcome User";
+        document.getElementById('nameofuser').style.display = 'block';
+        document.getElementById('logout2').style.display = 'block';
+      }
+    }
+
+    function logOut() {
+      document.cookie = 'tokenp_' + "=;expires=Thu, 01 Jan 1970 00:00:00 GMT";
+      location.href = 'index.html';
+    }
+
+    $(document).ready(function() {
+      checkUserSession();
+    });
+  </script>
+</body>
+
+</html>

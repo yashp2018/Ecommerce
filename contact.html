@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="">
+  <meta name="author" content="">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link rel="icon" type="image/png" sizes="32x32" href="blazemeter-favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="blazemeter-favicon-512x512.png">
+  <link rel="apple-touch-icon" href="blazemeter-favicon-512x512.png">
+
+  <title>Contact Us - STORE</title>
+  <link href="node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/latofonts.css" rel="stylesheet" type="text/css">
+  <link href="css/latostyle.css" rel="stylesheet" type="text/css">
+  <link href="style.css" rel="stylesheet" type="text/css">
+  <link href="animations.css" rel="stylesheet" type="text/css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <style>
+    .navbar-toggler {
+      z-index: 1;
+    }
+
+    body {
+      font-size: 11pt;
+      color: #868688;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+    }
+
+    nav {
+      background: linear-gradient(135deg, #4c00ff, #00cfff);
+      box-shadow: 0 2px 10px rgba(0, 102, 204, 0.3);
+    }
+
+    #footc {
+      padding-bottom: 3rem;
+      padding-top: 3rem;
+      background: linear-gradient(135deg, #4c00ff, #00cfff);
+      box-shadow: 0 2px 10px rgba(0, 102, 204, 0.3);
+      color: white;
+    }
+
+    nav a {
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #00aaff;
+      text-decoration: none;
+      text-shadow: 0 0 8px rgba(0, 170, 255, 0.5);
+    }
+
+    #nava {
+      color: white;
+      text-decoration: none;
+    }
+
+    .contact-hero {
+      padding: 80px 0;
+      text-align: center;
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contact-hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23ffffff" fill-opacity="0.1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,138.7C960,139,1056,117,1152,112C1248,107,1344,117,1392,122.7L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>') no-repeat bottom;
+      background-size: cover;
+    }
+
+    .contact-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .contact-title {
+      font-size: 3.5rem;
+      font-weight: bold;
+      margin-bottom: 20px;
+      animation: fadeInDown 1s ease;
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .contact-subtitle {
+      font-size: 1.5rem;
+      margin-bottom: 40px;
+      animation: fadeInUp 1s ease 0.3s both;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .contact-section {
+      background: white;
+      padding: 60px;
+      border-radius: 20px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      margin: 50px 0;
+      animation: slideInUp 0.8s ease;
+    }
+
+    @keyframes slideInUp {
+      from {
+        opacity: 0;
+        transform: translateY(50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .contact-form {
+      background: #f8f9fa;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    }
+
+    .form-group {
+      margin-bottom: 25px;
+    }
+
+    .form-control {
+      border: 2px solid #e9ecef;
+      border-radius: 10px;
+      padding: 12px 15px;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+    }
+
+    .form-control:focus {
+      border-color: #4c00ff;
+      box-shadow: 0 0 0 0.2rem rgba(76, 0, 255, 0.25);
+      transform: translateY(-2px);
+    }
+
+    .form-label {
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 8px;
+    }
+
+    .btn-submit {
+      background: linear-gradient(45deg, #4c00ff, #00cfff);
+      color: white;
+      border: none;
+      padding: 15px 40px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      border-radius: 30px;
+      transition: all 0.3s ease;
+      box-shadow: 0 5px 15px rgba(76, 0, 255, 0.3);
+      width: 100%;
+    }
+
+    .btn-submit:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(76, 0, 255, 0.4);
+      background: linear-gradient(45deg, #3d00cc, #00b8e6);
+    }
+
+    .contact-info {
+      padding: 40px;
+    }
+
+    .info-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 30px;
+      padding: 20px;
+      background: #f8f9fa;
+      border-radius: 10px;
+      transition: all 0.3s ease;
+    }
+
+    .info-item:hover {
+      transform: translateX(10px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .info-icon {
+      width: 50px;
+      height: 50px;
+      background: linear-gradient(135deg, #4c00ff, #00cfff);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.5rem;
+      margin-right: 20px;
+      flex-shrink: 0;
+    }
+
+    .info-content h4 {
+      color: #333;
+      margin-bottom: 5px;
+      font-weight: 600;
+    }
+
+    .info-content p {
+      color: #666;
+      margin: 0;
+    }
+
+    .map-container {
+      height: 400px;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      margin-top: 30px;
+    }
+
+    .social-links {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .social-link {
+      display: inline-block;
+      width: 50px;
+      height: 50px;
+      background: linear-gradient(135deg, #4c00ff, #00cfff);
+      border-radius: 50%;
+      color: white;
+      text-align: center;
+      line-height: 50px;
+      font-size: 1.3rem;
+      margin: 0 10px;
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+
+    .social-link:hover {
+      transform: translateY(-5px) scale(1.1);
+      box-shadow: 0 10px 20px rgba(76, 0, 255, 0.3);
+      color: white;
+      text-decoration: none;
+    }
+
+    .faq-section {
+      background: white;
+      padding: 60px;
+      border-radius: 20px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      margin: 50px 0;
+    }
+
+    .faq-item {
+      margin-bottom: 20px;
+      border: 1px solid #e9ecef;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      background: #f8f9fa;
+      padding: 20px;
+      cursor: pointer;
+      font-weight: 600;
+      color: #333;
+      transition: all 0.3s ease;
+      border: none;
+      width: 100%;
+      text-align: left;
+    }
+
+    .faq-question:hover {
+      background: linear-gradient(135deg, #4c00ff, #00cfff);
+      color: white;
+    }
+
+    .faq-answer {
+      padding: 20px;
+      background: white;
+      color: #666;
+      display: none;
+      animation: fadeIn 0.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+
+    .faq-item.active .faq-question {
+      background: linear-gradient(135deg, #4c00ff, #00cfff);
+      color: white;
+    }
+
+    .success-message {
+      display: none;
+      background: #d4edda;
+      color: #155724;
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 20px;
+      border: 1px solid #c3e6cb;
+      animation: slideDown 0.5s ease;
+    }
+
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .error-message {
+      display: none;
+      background: #f8d7da;
+      color: #721c24;
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 20px;
+      border: 1px solid #f5c6cb;
+      animation: shake 0.5s ease;
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-10px); }
+      75% { transform: translateX(10px); }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav style="height:80px" class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" id="nava" href="index.html">
+        <img width=50 height=50 style="margin-right:10px" src="blazemeter-favicon-512x512.png">
+        PRODUCT STORE
+      </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About us</a>
+          </li>
+          <li class="nav-item active">
+            <a class="nav-link" href="contact.html">Contact <span class="sr-only">(current)</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="cart.html">Cart</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" id="login2" data-toggle="modal" data-target="#logInModal">Log in</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" style="display:none" id="logout2" onClick="logOut()">Log out</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" style="display:none" id="nameofuser"></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" id="signin2" data-toggle="modal" data-target="#signInModal">Sign up</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <div class="contact-hero">
+    <div class="container contact-content">
+      <h1 class="contact-title">Contact Us</h1>
+      <p class="contact-subtitle">We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+    </div>
+  </div>
+
+  <!-- Contact Form Section -->
+  <div class="container">
+    <div class="contact-section">
+      <div class="row">
+        <div class="col-md-6">
+          <div class="contact-form">
+            <h3 class="mb-4">Send us a Message</h3>
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="name" class="form-label">Your Name *</label>
+                <input type="text" class="form-control" id="name" name="name" required>
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Your Email *</label>
+                <input type="email" class="form-control" id="email" name="email" required>
+              </div>
+              <div class="form-group">
+                <label for="subject" class="form-label">Subject *</label>
+                <input type="text" class="form-control" id="subject" name="subject" required>
+              </div>
+              <div class="form-group">
+                <label for="message" class="form-label">Message *</label>
+                <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-submit">Send Message</button>
+            </form>
+            <div class="success-message" id="successMessage">
+              <i class="fas fa-check-circle"></i> Your message has been sent successfully!
+            </div>
+            <div class="error-message" id="errorMessage">
+              <i class="fas fa-exclamation-circle"></i> There was an error sending your message. Please try again.
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="contact-info">
+            <h3 class="mb-4">Get in Touch</h3>
+            <div class="info-item">
+              <div class="info-icon">📍</div>
+              <div class="info-content">
+                <h4>Address</h4>
+                <p>2390 El Camino Real<br>San Francisco, CA 94022</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">📞</div>
+              <div class="info-content">
+                <h4>Phone</h4>
+                <p>+1 (440) 123-4567</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">✉️</div>
+              <div class="info-content">
+                <h4>Email</h4>
+                <p>support@productstore.com</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">🕐</div>
+              <div class="info-content">
+                <h4>Business Hours</h4>
+                <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM<br>Sunday: Closed</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="map-container">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3162.0954383747!2d-122.08424968468692!3d37.42199997982671!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fb5b5e5e5e5e5%3A0x5e5e5e5e5e5e5e5!2sGoogleplex!5e0!3m2!1sen!2sus!4v1234567890"
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ Section -->
+  <div class="container">
+    <div class="faq-section">
+      <h2 class="text-center mb-5">Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <button class="faq-question">What payment methods do you accept?</button>
+        <div class="faq-answer">
+          We accept all major credit cards (Visa, MasterCard, American Express), PayPal, and Apple Pay. All transactions are secured with industry-standard encryption.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">How long does shipping take?</button>
+        <div class="faq-answer">
+          Standard shipping typically takes 5-7 business days. Express shipping options are available for 2-3 business day delivery. International shipping times vary by location.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">What is your return policy?</button>
+        <div class="faq-answer">
+          We offer a 30-day return policy for all unused items in their original packaging. Simply contact our customer service team to initiate a return.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Do you offer international shipping?</button>
+        <div class="faq-answer">
+          Yes, we ship to over 50 countries worldwide. International shipping rates and delivery times vary by destination.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">How can I track my order?</button>
+        <div class="faq-answer">
+          Once your order ships, you'll receive a tracking number via email. You can use this number to track your package on our website or the carrier's website.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Social Links -->
+  <div class="container">
+    <div class="text-center mb-5">
+      <h3>Follow Us</h3>
+      <p>Stay connected with us on social media</p>
+      <div class="social-links">
+        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div id="footc">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-4 col-lg-4 col-md-4">
+          <div class="thumbnail">
+            <div class="caption">
+              <h4><b>About Us</b></h4>
+              <p>We believe performance needs to be validated at every stage of the software development cycle and our
+                open source compatible, massively scalable platform makes that a reality.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-3 col-lg-3 col-md-3">
+          <div class="thumbnail">
+            <div class="caption">
+              <h4><b>Get in Touch</b></h4>
+              <p>Address: 2390 El Camino Real</p>
+              <p>Phone: +440 123456</p>
+              <p>Email: demo@blazemeter.com</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-4 col-lg-4 col-md-4">
+          <div class="thumbnail">
+            <div class="caption">
+              <h4><img width=50 height=50 style="margin-right:10px" src="blazemeter-favicon-512x512.png"> PRODUCT STORE</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="py-5 bg-inverse">
+    <p class="m-0 text-center text-white">Copyright © Product Store</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="node_modules/jquery/dist/jquery.min.js"></script>
+  <script src="node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <script>
+    function getCookie(cname) {
+      const name = cname + "=";
+      const ca = document.cookie.split(';');
+      for (let i = 0; i < ca.length; i++) {
+        let c = ca[i];
+        while (c.charAt(0) === ' ') c = c.substring(1);
+        if (c.indexOf(name) === 0) return c.substring(name.length, c.length);
+      }
+      return "";
+    }
+
+    function checkUserSession() {
+      const userToken = getCookie("tokenp_");
+      if (userToken) {
+        document.getElementById("signin2").style.display = 'none';
+        document.getElementById("login2").style.display = 'none';
+        document.getElementById('nameofuser').textContent = "Welcome User";
+        document.getElementById('nameofuser').style.display = 'block';
+        document.getElementById('logout2').style.display = 'block';
+      }
+    }
+
+    function logOut() {
+      document.cookie = 'tokenp_' + "=;expires=Thu, 01 Jan 1970 00:00:00 GMT";
+      location.href = 'index.html';
+    }
+
+    $(document).ready(function() {
+      checkUserSession();
+
+      // Contact form submission
+      $('#contactForm').on('submit', function(e) {
+        e.preventDefault();
+        
+        // Get form data
+        const formData = {
+          name: $('#name').val(),
+          email: $('#email').val(),
+          subject: $('#subject').val(),
+          message: $('#message').val()
+        };
+
+        // Validate form
+        if (!formData.name || !formData.email || !formData.subject || !formData.message) {
+          $('#errorMessage').text('Please fill in all required fields.').show();
+          setTimeout(() => {
+            $('#errorMessage').hide();
+          }, 5000);
+          return;
+        }
+
+        // Simulate form submission
+        setTimeout(() => {
+          $('#successMessage').show();
+          $('#contactForm')[0].reset();
+          
+          setTimeout(() => {
+            $('#successMessage').hide();
+          }, 5000);
+        }, 1000);
+      });
+
+      // FAQ accordion
+      $('.faq-question').on('click', function() {
+        const faqItem = $(this).parent();
+        const isActive = faqItem.hasClass('active');
+        
+        // Close all FAQ items
+        $('.faq-item').removeClass('active');
+        
+        // Open clicked item if it wasn't active
+        if (!isActive) {
+          faqItem.addClass('active');
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>

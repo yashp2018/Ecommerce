@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="">
+  <meta name="author" content="">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link rel="icon" type="image/png" sizes="32x32" href="blazemeter-favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="blazemeter-favicon-512x512.png">
+  <link rel="apple-touch-icon" href="blazemeter-favicon-512x512.png">
+
+  <title>STORE</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://vjs.zencdn.net/7.20.3/video-js.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet" type="text/css">
+  <link href="animations.css" rel="stylesheet" type="text/css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <style>
+    .navbar-toggler {
+      z-index: 1;
+    }
+
+    @media (max-width: 800px) {
+      #carouselExampleIndicators {
+        display: none;
+      }
+    }
+
+    /* Temporary fix for img-fluid sizing within the carousel */
+
+    .carousel-item.active,
+    .carousel-item-next,
+    .carousel-item-prev {
+      display: block;
+    }
+
+    body {
+      font-size: 11pt;
+      /*padding-top: 50px;*/
+      color: #868688;
+      background-color: #FAFCFF;
+    }
+
+    nav {
+      /*background-color: #e7e7e7*/
+      background: linear-gradient(135deg, #4c00ff, #00cfff);
+      box-shadow: 0 2px 10px rgba(0, 102, 204, 0.3);
+    }
+
+    /*      .fixed-top{
+        position:absolute;
+
+      } */
+
+    #footc {
+      padding-bottom: 3rem;
+      padding-top: 3rem;
+      /*background-color: #e7e7e7*/
+      background: linear-gradient(135deg, #4c00ff, #00cfff);
+      box-shadow: 0 2px 10px rgba(0, 102, 204, 0.3);
+      color: white;
+    }
+
+    #cat {
+      /*background-color: #e7e7e7*/
+      background: linear-gradient(135deg, #4c00ff, #00cfff);
+      box-shadow: 0 2px 10px rgba(0, 102, 204, 0.3);
+      color: white;
+      /*font-family: Lato;*/
+      font-size: 25px;
+      font-weight: bold;
+      /*font-style: normal;*/
+      /*font-variant: normal;*/
+    }
+
+    nav a {
+      color: white;
+      /*font-family: Lato;*/
+      font-size: 16px;
+      font-weight: bold;
+      /*color: #868688;*/
+    }
+
+    #itemc {
+      /*color:white;*/
+      /*font-family: Lato;*/
+      font-size: 20px;
+      font-weight: bold;
+      color: #666;
+    }
+
+    nav a:hover {
+      color: #00aaff;
+      text-decoration: none;
+      text-shadow: 0 0 8px rgba(0, 170, 255, 0.5);
+    }
+
+    #nava {
+      color: white;
+      text-decoration: none;
+    }
+
+    .navbar-toggle .icon-bar {
+      background-color: #868688;
+    }
+
+    .starter-template {
+      padding: 40px 15px;
+      text-align: center;
+    }
+
+    .video-js {
+      margin: 0 auto;
+    }
+
+    input {
+      margin-top: 15px;
+      min-width: 450px;
+      padding: 5px;
+    }
+
+    #next2 {
+      cursor: pointer;
+      float: right;
+    }
+
+    .navbar-toggleable-md>.container {
+      align-self: flex-start;
+    }
+
+    #carouselExampleIndicators {
+
+      /*width: 86%;*/
+      margin-left: 2%;
+      -webkit-box-shadow: 0px 11px 5px -1px rgba(0, 0, 0, 0.31);
+      -moz-box-shadow: 0px 11px 5px -1px rgba(0, 0, 0, 0.31);
+      box-shadow: 0px 11px 5px -1px rgba(0, 0, 0, 0.31);
+    }
+
+    #contcar {
+      position: absolute;
+      display: block;
+      left: calc(50% - 400px);
+      top: 22%;
+      z-index: 2;
+      margin-left: auto !important;
+      margin-right: auto;
+      align-items: center !important;
+      width: 800px;
+    }
+
+
+    .carousel-control-prev {
+      left: -10%;
+    }
+
+    .carousel-control-next {
+      right: -10%;
+    }
+
+    #contcont {
+      margin-top: 6%;
+    }
+
+    #article {
+      line-height: 1.5rem;
+      height: 4.7rem;
+      overflow: hidden;
+      text-overflow: -o-ellipsis-lastline;
+    }
+
+    h2.grrrr {
+      display: table;
+      white-space: nowrap;
+
+      &:after {
+        border-top: 3px solid black;
+        content: '';
+        display: table-cell;
+        position: relative;
+        top: 0.8em;
+        width: 30%;
+      }
+
+      &:after {
+        left: 1.5%;
+      }
+    }
+
+    h4.grrrr {
+      position: relative;
+      overflow: hidden;
+    }
+
+
+    h4.grrrr:after {
+      display: inline-block;
+      content: "";
+      height: 2px;
+      background: white;
+      position: absolute;
+      width: 22%;
+      top: 50%;
+      margin-top: 2px;
+      margin-left: 15px;
+    }
+
+    .py-5 {
+      padding-bottom: 1rem !important;
+      padding-top: 1rem !important;
+    }
+
+    #fotcont {
+      margin-left: 10%;
+    }
+
+    .slide-image {
+      width: 100%;
+    }
+
+    .carousel-holder {
+      margin-bottom: 30px;
+    }
+
+    .carousel-control,
+    .item {
+      border-radius: 4px;
+    }
+
+    /*#divcarcont{
+  align-self: flex-end;
+}*/
+
+    html,
+    body {
+      max-width: 100%;
+      overflow-x: hidden;
+      padding: 0px !important;
+    }
+
+    .navbar-nav {
+      display: flex;
+    }
+
+    .navbar-toggleable-md .navbar-nav {
+      -moz-box-direction: normal;
+      -moz-box-orient: horizontal;
+      flex-direction: row;
+    }
+
+    .ml-auto {
+      margin-left: auto !important;
+    }
+
+    .navbar-collapse {
+      flex-basis: 44% !important;
+    }
+
+    .navbar-brand {
+      margin-right: 20rem;
+    }
+
+    .navbar-toggleable-md .navbar-nav .nav-link {
+      padding-left: 0.5rem;
+      padding-right: 0.5rem;
+    }
+
+    .navbar-toggleable-md .navbar-collapse {
+      /*display: contents;*/
+      width: 100%;
+    }
+
+    #narvbarx {
+      align-items: baseline !important;
+    }
+
+    .btn-success {
+      background-color: #34a853 !important;
+      border-color: #34a853 !important;
+      color: white !important;
+    }
+
+    .btn-success:hover {
+      background-color: #2d8f47 !important;
+      border-color: #2d8f47 !important;
+    }
+
+    #footc .thumbnail {
+      border: 1px solid transparent !important;
+    }
+
+    /* Modern animations and transitions */
+    .card {
+      transition: all 0.3s ease;
+      animation: fadeInUp 0.6s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .product-card {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .product-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      transition: left 0.5s ease;
+      z-index: 1;
+    }
+
+    .product-card:hover::before {
+      left: 100%;
+    }
+
+    .btn-primary {
+      background: linear-gradient(45deg, #4c00ff, #00cfff);
+      border: none;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-primary::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+      transition: left 0.5s ease;
+    }
+
+    .btn-primary:hover::before {
+      left: 100%;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(76, 0, 255, 0.3);
+    }
+
+    .loading-skeleton {
+      background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+      background-size: 200% 100%;
+      animation: loading 1.5s infinite;
+    }
+
+    @keyframes loading {
+      0% {
+        background-position: 200% 0;
+      }
+      100% {
+        background-position: -200% 0;
+      }
+    }
+
+    .pulse-animation {
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.05);
+      }
+      100% {
+        transform: scale(1);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- modal -->
+  <div class="modal fade" id="exampleModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">New message</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="form-group">
+              <label for="recipient-name" class="form-control-label">Contact Email:</label>
+              <input type="text" class="form-control" id="recipient-email">
+            </div>
+            <div class="form-group">
+              <label for="recipient-name" class="form-control-label">Contact Name:</label>
+              <input type="text" class="form-control" id="recipient-name">
+            </div>
+            <div class="form-group">
+              <label for="message-text" class="form-control-label">Message:</label>
+              <textarea class="form-control" id="message-text"></textarea>
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+          <button type="button" onclick="send()" class="btn btn-primary">Send message</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- end modal -->
+
+  <!-- modal SignIn -->
+  <div class="modal fade" id="signInModal" tabindex="-1" role="dialog" aria-labelledby="signInModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="signInModalLabel">Sign up</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="form-group">
+              <label for="sign-username" class="form-control-label">Username:</label>
+              <input type="text" class="form-control" id="sign-username">
+            </div>
+            <div class="form-group">
+              <label for="sign-password" class="form-control-label">Password:</label>
+              <input type="password" class="form-control" id="sign-password">
+            </div>
+            <div class="form-group">
+              <label id="errors" style="color:red" class="form-control-label"></label>
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+          <button type="button" onClick="register()" class="btn btn-primary">Sign up</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- end modal -->
+
+  <!-- modal logIn -->
+  <div class="modal fade" id="logInModal" tabindex="-1" role="dialog" aria-labelledby="logInModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="logInModalLabel">Log in</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="form-group">
+              <label for="log-name" class="form-control-label">Username:</label>
+              <input type="text" class="form-control" id="loginusername">
+            </div>
+            <div class="form-group">
+              <label for="log-pass" class="form-control-label">Password:</label>
+              <input type="password" class="form-control" id="loginpassword">
+            </div>
+            <div class="form-group">
+              <label for="log-pass" id="errorl" class="form-control-label"></label>
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+          <button type="button" onClick="logIn()" class="btn btn-primary">Log in</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- end modal -->
+
+  <!-- modal video -->
+  <div class="modal fade" id="videoModal" role="dialog">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="videoModalLabel">About us</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="form-group">
+              <video poster="imgs/front.jpg" id=example-video width=400 height=320 class="video-js" controls>
+              </video>
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Top navigation -->
+  <nav id="narvbarx" class="navbar navbar-expand-lg navbar-dark bg-inverse modern-navbar">
+    <a class="navbar-brand d-flex align-items-center" id="nava" href="index.html">
+      <img width="40" height="40" class="mr-2" src="blazemeter-favicon-512x512.png" alt="Logo">
+      <span class="brand-text">NovaTech Store</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarExample"
+      aria-controls="navbarExample" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarExample">
+      <ul class="navbar-nav ml-auto align-items-lg-center">
+        <li class="nav-item active">
+          <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="shop.html">Shop</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+        <li class="nav-item d-none d-lg-block">
+          <span class="divider-dot"></span>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" id="cartur" href="cart.html">
+            <i class="fas fa-shopping-bag mr-1"></i> Cart
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#" id="login2" data-toggle="modal" data-target="#logInModal">Login</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#" style="display:none" id="logout2" onClick="logOut()">Logout</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link username-pill" href="#" style="display:none" id="nameofuser"></a>
+        </li>
+        <li class="nav-item">
+          <a class="btn btn-sm btn-outline-light rounded-pill px-3 ml-lg-2" href="#" id="signin2" data-toggle="modal"
+            data-target="#signInModal">Sign up</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero section -->
+  <header class="hero-section">
+    <div class="container h-100">
+      <div class="row align-items-center h-100">
+        <div class="col-lg-6 hero-copy">
+          <p class="eyebrow">Beats Solo Collection</p>
+          <h1 class="hero-title">Wireless <span>Sound</span> That Moves With You</h1>
+          <p class="hero-subtitle">
+            Discover the latest phones, laptops, consoles and smart accessories designed for immersive entertainment
+            and everyday productivity.
+          </p>
+          <div class="hero-actions">
+            <a href="#product-grid" class="btn btn-primary btn-lg mr-3">Shop Best Sellers</a>
+            <button class="btn btn-outline-light btn-lg" data-toggle="modal" data-target="#videoModal">
+              <i class="fas fa-play mr-1"></i> Watch Story
+            </button>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <span class="meta-label">Free Shipping</span>
+              <span class="meta-text">On all orders over $50</span>
+            </div>
+            <div>
+              <span class="meta-label">24/7 Support</span>
+              <span class="meta-text">Tech experts on demand</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 hero-media">
+          <div class="hero-device-card pulse-animation">
+            <div class="hero-gradient-circle"></div>
+            <img src="imgs/i15 pro max.jpg" alt="Featured device" class="hero-main-image img-fluid">
+            <div class="hero-floating-card">
+              <p class="small mb-1">Summer Sale</p>
+              <h5 class="mb-1">Up to 30% OFF</h5>
+              <p class="mb-0 text-muted small">Limited time on selected devices</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Category tiles -->
+  <section class="category-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="category-card category-earphones">
+            <div class="category-label">Enjoy with</div>
+            <h3>Wireless Earphones</h3>
+            <a href="#" onclick="byCat('phone')" class="btn btn-light btn-sm rounded-pill">
+              Shop by Category
+            </a>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="category-card category-wearables">
+            <div class="category-label">New</div>
+            <h3>Smart Wearables</h3>
+            <a href="#" onclick="byCat('notebook')" class="btn btn-light btn-sm rounded-pill">
+              Explore Devices
+            </a>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="category-card category-laptops">
+            <div class="category-label">Trend</div>
+            <h3>Ultra Thin Laptops</h3>
+            <a href="#" onclick="byCat('monitor')" class="btn btn-light btn-sm rounded-pill">
+              View Collection
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mt-md-2">
+        <div class="col-md-4 mb-4">
+          <div class="category-card category-consoles">
+            <div class="category-label">Best</div>
+            <h3>Gaming Consoles</h3>
+            <a href="#product-grid" class="btn btn-light btn-sm rounded-pill">
+              Browse Deals
+            </a>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="category-card category-vr">
+            <div class="category-label">Play</div>
+            <h3>Virtual Reality</h3>
+            <a href="#product-grid" class="btn btn-light btn-sm rounded-pill">
+              See Accessories
+            </a>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="category-card category-speakers">
+            <div class="category-label">New</div>
+            <h3>Smart Speakers</h3>
+            <a href="#product-grid" class="btn btn-light btn-sm rounded-pill">
+              Shop Audio
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo banner -->
+  <section class="promo-banner">
+    <div class="container h-100">
+      <div class="row align-items-center h-100">
+        <div class="col-lg-7">
+          <p class="promo-eyebrow">20% OFF • Limited Time</p>
+          <h2 class="promo-title">Final Summer Sale</h2>
+          <p class="promo-copy">
+            Upgrade your everyday tech with exclusive bundles on phones, laptops and accessories. Offer valid until
+            7th Dec.
+          </p>
+          <a href="#product-grid" class="btn btn-light btn-lg rounded-pill">
+            Shop Sale
+          </a>
+        </div>
+        <div class="col-lg-5 text-lg-right text-center mt-4 mt-lg-0">
+          <img src="imgs/i14 pro max.jpg" alt="Sale device" class="promo-image img-fluid">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product grid / dynamic content -->
+  <main class="product-section" id="product-grid">
+    <div class="container">
+      <div class="section-header d-flex flex-column flex-md-row align-items-md-center justify-content-between mb-4">
+        <div>
+          <h2 class="mb-1">Best Seller Products</h2>
+          <p class="text-muted mb-0">Curated picks from our community – refreshed automatically from the store API.</p>
+        </div>
+        <div class="d-flex align-items-center mt-3 mt-md-0">
+          <span class="badge badge-pill badge-soft-success mr-2">Live</span>
+          <small class="text-muted">Dynamic content powered by Demoblaze API</small>
+        </div>
+      </div>
+
+      <div class="row product-layout">
+        <aside class="col-lg-3 mb-4 mb-lg-0">
+          <div class="filter-panel">
+            <h5 class="mb-3">Browse by Category</h5>
+            <button type="button" class="btn btn-filter active" onclick="location.reload()">All Products</button>
+            <button type="button" class="btn btn-filter" onClick="byCat('phone')">Phones</button>
+            <button type="button" class="btn btn-filter" onClick="byCat('notebook')">Laptops</button>
+            <button type="button" class="btn btn-filter" onClick="byCat('monitor')">Monitors</button>
+            <hr>
+            <p class="small text-muted mb-1">Need something else?</p>
+            <a href="contact.html" class="small">Talk with a specialist →</a>
+          </div>
+        </aside>
+
+        <section class="col-lg-9">
+          <div class="row" id="tbodyid">
+            <!-- Dynamic product cards are injected here by main.js -->
+          </div>
+
+          <form name="frm" id="frm" class="d-flex justify-content-end mt-3" onsubmit="return false">
+            <ul class="pagination custom-pagination mb-0">
+              <li class="page-item">
+                <button class="page-link" id="prev2">Previous</button>
+              </li>
+              <li class="page-item">
+                <button class="page-link" id="next2">Next</button>
+              </li>
+            </ul>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://vjs.zencdn.net/7.20.3/video.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="text/javascript" src="main.js"></script>
+
+  <div id="footc">
+    <div id="fotcont" class="row">
+      <div class="col-sm-4 col-lg-4 col-md-4">
+        <div class="thumbnail">
+          <div class="caption">
+            <h4 class="grrrr"><b>About Us</b></h4>
+            <p>We believe performance needs to be validated at every stage of the software development cycle and our
+              open source compatible, massively scalable platform makes that a reality.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-3 col-lg-3 col-md-3">
+        <div class="thumbnail">
+          <div class="caption">
+            <h4 class="grrrr"><b>Get in Touch</b></h4>
+            <p>Address: 2390 El Camino Real</p>
+            <p>Phone: +440 123456</p>
+            <p>Email: demo@blazemeter.com </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-4 col-lg-4 col-md-4">
+        <div class="thumbnail">
+          <div class="caption">
+            <h4><img width=50 height=50 style="margin-right:10px" src="blazemeter-favicon-512x512.png"> PRODUCT STORE</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <footer class="py-5 bg-inverse">
+      <p class="m-0 text-center text-white">Copyright &copy; Product Store</p>
+    </footer>
+</body>
+
+</html>
